@@ -1,4 +1,5 @@
 1. help text - within browser - per tool
+    1. Describe parameters
 1. description - on the size
 1. Add installation instructions
 1. Add screenshots
