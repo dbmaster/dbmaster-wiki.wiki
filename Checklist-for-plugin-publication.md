@@ -8,5 +8,5 @@
     1. Best size for screenshots is 600x372 px
 1. Describe the plugin in pom.xml
     1. Describe tags; use comma as separator (XPath - project.build.plugins.plugin.configuration.instructions.Tags)
-    1. Add author (XPath - project.build.plugins.plugin.configuration.instructions.Tags
+    1. Add author (XPath - project.build.plugins.plugin.configuration.instructions.Author)
 1. Release notes (what's new) into src\main\resources\META-INF\release-notes.html
