@@ -3,7 +3,7 @@
 1. Add installation instructions
 1. Add screenshots
     1. Screenshots are described in file src\main\resources\META-INF\screenshots.txt
-    1. Every line in screenshot.txt should be in format <filename>=<description>
+    1. Every line in screenshot.txt should be in format [filename]=[description]
     1. Screenshots should be placed into folder src\main\resources\META-INF
     1. Best size for screenshots is 600x372 px
 1. Describe the plugin in pom.xml
