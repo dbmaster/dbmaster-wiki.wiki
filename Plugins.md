@@ -1,20 +1,20 @@
-| Plugin        | CI Job link   | 
-| ------------- |---------------|
-| [bulk-export](https://github.com/dbmaster/bulk-export)   | [link]() |
+| Plugin        | CI Job | Notes |
+| ------------- |--------|-------|
+| [bulk-export](https://github.com/dbmaster/bulk-export)     | |
 | [contact-links](https://github.com/dbmaster/contact-links) | |
-| [database-sync] | |
-| [data-diff] | [link](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) |
+| [database-sync](https://github.com/dbmaster/database-sync) | |
+| [data-diff](https://github.com/dbmaster/data-diff) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) |
 | [data-export] | |
-| [data-search] | |
+| [data-search](https://github.com/dbmaster/data-search) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) |
 | [data-tracker] | |
 | [db-best-practices] | |
 | [db-landscape] | |
-| [dbmaster-api] | |
+| [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) |
 | [dbmaster-core] | |
 | [dbmaster-root] | |
 | [dbmaster-sync] | |
 | [db-mover] | |
-| [db-query] | |
+| [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) |
 | [db-script-user] | |
 | [detached-file-search] | |
 | [dictionary-import] | |
