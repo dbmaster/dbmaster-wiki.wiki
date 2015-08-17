@@ -10,14 +10,14 @@
 | [db-best-practices] | |
 | [db-landscape] | |
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) |
-| [dbmaster-core] | |
-| [dbmaster-root] | |
-| [dbmaster-sync] | |
+| [dbmaster-core] | | ??? Empty repository | 
+| [dbmaster-root] | | 
+| [dbmaster-sync] | | Merge into dbmaster-tools |
 | [db-mover] | |
 | [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) |
 | [db-script-user] | |
 | [detached-file-search] | |
-| [dictionary-import] | |
+| [dictionary-import] | | TODO: Test export / import |
 | [inventory-applications] | |
 | [inventory-databases] | |
 | [inventory-import] | |
@@ -25,14 +25,14 @@
 | [job-list] | |
 | [ldap-tools] | |
 | [login-audit] | |
-| [model-export] | |
+| [model-export] | | Add a button, made embedded |
 | [permission-report](https://github.com/dbmaster/permission-report) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
 | [schema-diff] | |
-| [schema-diff-test] | |
+| [schema-diff-test] | | Should be merged into schema-diff |
 | [script-runner] | |
 | [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | [table-size] | |
 | [view-tester] | |
 | [wmi-query] | |
 | [Application Ownership] | |
-| [Contact Importer] | |
+| [Contact Importer] | | Should be merged into inventory-import |
