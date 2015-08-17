@@ -10,7 +10,6 @@
 | [db-best-practices] | |
 | [db-landscape] | |
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) |
-| [dbmaster-core] | | ??? Empty repository | 
 | [dbmaster-root] | | 
 | [dbmaster-sync] | | Merge into dbmaster-tools |
 | [db-mover] | |
