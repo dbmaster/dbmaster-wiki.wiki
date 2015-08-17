@@ -33,7 +33,7 @@
 | [script-runner] | |
 | [sqlserver-server-info](https://github.com/dbmaster/sqlserver-server-info) |  |
 | [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
-| [table-size] | |
+| [table-size](https://github.com/dbmaster/table-size) | |
 | [view-tester](https://github.com/dbmaster/view-tester) | | [Website](https://www.dbmaster.io/plugins/view-tester) 1.1.0 |
 | [wmi-query](https://github.com/dbmaster/wmi-query) | | [Website](https://www.dbmaster.io/plugins/wmi-query) 0.3.0 |
 | [Application Ownership] | |
