@@ -13,7 +13,7 @@
 | [dbmaster-root] | | Maintained in the SUBVERSION. Should be published |
 | [dbmaster-sync] | | Merge into dbmaster-tools |
 | [db-mover] | |
-| [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) |
+| [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) * [Website](https://www.dbmaster.io/plugins/db-query) |
 | [db-script-user] | |
 | [detached-file-search] | |
 | [dictionary-import] | | TODO: Test export / import |
