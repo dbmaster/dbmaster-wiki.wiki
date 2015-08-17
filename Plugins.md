@@ -3,9 +3,9 @@
 | [bulk-export](https://github.com/dbmaster/bulk-export)       | |
 | [contact-links](https://github.com/dbmaster/contact-links)   | | [Website](https://www.dbmaster.io/plugins/contact-links) 1.2.0 |
 | [database-sync](https://github.com/dbmaster/database-sync)   | |
-| [data-diff](https://github.com/dbmaster/data-diff)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) |
-| [data-export](https://github.com/dbmaster/data-export)       | |
-| [data-search](https://github.com/dbmaster/data-search)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) |
+| [data-diff](https://github.com/dbmaster/data-diff)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) | [Website](https://www.dbmaster.io/plugins/data-diff) 1.2.0 |
+| [data-export](https://github.com/dbmaster/data-export)       | | | [Website](https://www.dbmaster.io/plugins/data-export) 1.1.0
+| [data-search](https://github.com/dbmaster/data-search)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) 1.3.0 |
 | [data-tracker] | |
 | [db-best-practices] (https://github.com/dbmaster/db-best-practices) | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
 | [db-landscape] (https://github.com/dbmaster/db-landscape) | | [Website](https://www.dbmaster.io/plugins/db-landscape) |
@@ -13,7 +13,7 @@
 | [dbmaster-root] | | | Maintained in the SUBVERSION. Should be published |
 | [dbmaster-sync] | | | Merge into dbmaster-tools |
 | [db-mover] | |
-| [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) |
+| [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
 | [db-script-user] | |
 | [detached-file-search] | |
 | [dictionary-import] | | | TODO: Test export / import |
@@ -31,7 +31,7 @@
 | [script-runner] | |
 | [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | [table-size] | |
-| [view-tester](https://github.com/dbmaster/view-tester) | | [Website](https://www.dbmaster.io/plugins/view-tester) |
-| [wmi-query](https://github.com/dbmaster/wmi-query) | | [Website](https://www.dbmaster.io/plugins/wmi-query) |
+| [view-tester](https://github.com/dbmaster/view-tester) | | [Website](https://www.dbmaster.io/plugins/view-tester) 1.1.0 |
+| [wmi-query](https://github.com/dbmaster/wmi-query) | | [Website](https://www.dbmaster.io/plugins/wmi-query) 0.3.0 |
 | [Application Ownership] | |
 | [Contact Importer] | | | Should be merged into inventory-import |
