@@ -26,7 +26,7 @@
 | [ldap-tools] | |
 | [login-audit] | |
 | [model-export] | |
-| [permission-report] | |
+| [permission-report](https://github.com/dbmaster/permission-report) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
 | [schema-diff] | |
 | [schema-diff-test] | |
 | [script-runner] | |
