@@ -1,4 +1,4 @@
-| Plugin        | CI Job | Notes |
+| Plugin        | Links | Notes |
 | ------------- |--------|-------|
 | [bulk-export](https://github.com/dbmaster/bulk-export)     | |
 | [contact-links](https://github.com/dbmaster/contact-links) | |
