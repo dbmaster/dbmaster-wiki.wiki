@@ -1,9 +1,9 @@
 | Plugin        | CI Job link   | 
 | ------------- |---------------|
-| [bulk-export](https://github.com/dbmaster/bulk-export)   | |
-| [contact-links] | |
+| [bulk-export](https://github.com/dbmaster/bulk-export)   | [link]() |
+| [contact-links](https://github.com/dbmaster/contact-links) | |
 | [database-sync] | |
-| [data-diff] | |
+| [data-diff] | [link](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) |
 | [data-export] | |
 | [data-search] | |
 | [data-tracker] | |
