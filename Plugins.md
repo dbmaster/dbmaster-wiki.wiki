@@ -30,7 +30,7 @@
 | [schema-diff] | |
 | [schema-diff-test] | |
 | [script-runner] | |
-| [sqlserver-space-info] | |
+| [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | [table-size] | |
 | [view-tester] | |
 | [wmi-query] | |
