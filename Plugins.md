@@ -29,6 +29,7 @@
 | [schema-diff] | |
 | [schema-diff-test] | | | Should be merged into schema-diff |
 | [script-runner] | |
+| [sqlserver-server-info](https://github.com/dbmaster/sqlserver-server-info) |  |
 | [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | [table-size] | |
 | [view-tester](https://github.com/dbmaster/view-tester) | | [Website](https://www.dbmaster.io/plugins/view-tester) 1.1.0 |
