@@ -8,7 +8,7 @@
 | [data-search](https://github.com/dbmaster/data-search)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) 1.3.0 |
 | [data-tracker] | |
 | [db-best-practices] (https://github.com/dbmaster/db-best-practices) | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
-| [db-landscape] (https://github.com/dbmaster/db-landscape) | | [Website](https://www.dbmaster.io/plugins/db-landscape) |
+| [db-landscape] (https://github.com/dbmaster/db-landscape) | | [Website](https://www.dbmaster.io/plugins/db-landscape) 0.1.0 |
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) | | Maintained in the SUBVERSION. Should be published. Do we need a CI job for dbmaster-api? |
 | [dbmaster-root] | | | Maintained in the SUBVERSION. Should be published |
 | [dbmaster-sync] | | | Merge into dbmaster-tools |
@@ -24,7 +24,7 @@
 | [job-list] | |
 | [ldap-tools] | |
 | [login-audit] | |
-| [model-export] | | [Website](https://www.dbmaster.io/plugins/model-export) | Add a button, made embedded | 
+| [model-export] | | [Website](https://www.dbmaster.io/plugins/model-export) 0.0.2 | Add a button, made embedded | 
 | [permission-report](https://github.com/dbmaster/permission-report) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
 | [schema-diff] | |
 | [schema-diff-test] | | | Should be merged into schema-diff |
