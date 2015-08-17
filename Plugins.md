@@ -32,6 +32,6 @@
 | [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | [table-size] | |
 | [view-tester](https://github.com/dbmaster/view-tester) | [Website](https://www.dbmaster.io/plugins/view-tester) |
-| [wmi-query] | |
+| [wmi-query](https://github.com/dbmaster/wmi-query) | [Website](https://www.dbmaster.io/plugins/wmi-query) |
 | [Application Ownership] | |
 | [Contact Importer] | | Should be merged into inventory-import |
