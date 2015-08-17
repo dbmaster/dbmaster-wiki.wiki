@@ -7,7 +7,7 @@
 | [data-export] | |
 | [data-search](https://github.com/dbmaster/data-search) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) |
 | [data-tracker] | |
-| [db-best-practices] | |
+| [db-best-practices] (https://github.com/dbmaster/db-best-practices) | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
 | [db-landscape] | |
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) | Maintained in the SUBVERSION. Should be published. Do we need a CI job for dbmaster-api? |
 | [dbmaster-root] | | Maintained in the SUBVERSION. Should be published |
