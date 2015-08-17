@@ -20,7 +20,7 @@
 | [dictionary-import](https://github.com/dbmaster/dictionary-import) | | | TODO: Test export / import |
 | [inventory-applications] | |
 | [inventory-databases] | |
-| [inventory-import] | |
+| [inventory-import](https://github.com/dbmaster/inventory-import) | |
 | [job-history](https://github.com/dbmaster/job-history) | |
 | [job-list](https://github.com/dbmaster/job-list) | |
 | [ldap-tools](https://github.com/dbmaster/ldap-tools) | |
