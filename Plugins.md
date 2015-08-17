@@ -14,16 +14,16 @@
 | [dbmaster-sync](https://github.com/dbmaster/dbmaster-sync)   | | | Merge into dbmaster-tools |
 | [dbmaster-tools](https://github.com/dbmaster/dbmaster-tools)
 | [db-mover] | |
-| [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
-| [db-script-user] | |
+| [db-query](https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
+| [db-script-user](https://github.com/dbmaster/db-script-user) | |
 | [detached-file-search](https://github.com/dbmaster/detached-file-search) | |
 | [dictionary-import](https://github.com/dbmaster/dictionary-import) | | | TODO: Test export / import |
 | [inventory-applications] | |
 | [inventory-databases] | |
 | [inventory-import] | |
-| [job-history] | |
+| [job-history](https://github.com/dbmaster/job-history) | |
 | [job-list](https://github.com/dbmaster/job-list) | |
-| [ldap-tools] | |
+| [ldap-tools](https://github.com/dbmaster/ldap-tools) | |
 | [login-audit](https://github.com/dbmaster/login-audit) | |
 | [load-tester](https://github.com/dbmaster/load-tester) | | |
 | [model-export](https://github.com/dbmaster/model-export) | | [Website](https://www.dbmaster.io/plugins/model-export) 0.0.2 | Add a button, made embedded | 
