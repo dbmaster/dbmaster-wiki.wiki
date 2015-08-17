@@ -4,7 +4,7 @@
 | [contact-links](https://github.com/dbmaster/contact-links)   | | [Website](https://www.dbmaster.io/plugins/contact-links) 1.2.0 |
 | [database-sync](https://github.com/dbmaster/database-sync)   | |
 | [data-diff](https://github.com/dbmaster/data-diff)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) | [Website](https://www.dbmaster.io/plugins/data-diff) 1.2.0 |
-| [data-export](https://github.com/dbmaster/data-export)       | | | [Website](https://www.dbmaster.io/plugins/data-export) 1.1.0
+| [data-export](https://github.com/dbmaster/data-export)       | | [Website](https://www.dbmaster.io/plugins/data-export) 1.1.0 | 
 | [data-search](https://github.com/dbmaster/data-search)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) 1.3.0 |
 | [data-tracker] | |
 | [db-best-practices] (https://github.com/dbmaster/db-best-practices) | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
