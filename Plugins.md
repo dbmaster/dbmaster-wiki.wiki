@@ -1,10 +1,10 @@
-| Plugin                                                       | Links | Notes |
-|--------------------------------------------------------------|--------|-------|
+| Plugin                                                       | Links                            | Notes |
+|--------------------------------------------------------------|----------------------------------|-------|
 | [bulk-export](https://github.com/dbmaster/bulk-export)       | |
-| [contact-links](https://github.com/dbmaster/contact-links)   | |
+| [contact-links](https://github.com/dbmaster/contact-links)   | [Website](https://www.dbmaster.io/plugins/contact-links) |
 | [database-sync](https://github.com/dbmaster/database-sync)   | |
 | [data-diff](https://github.com/dbmaster/data-diff)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) |
-| [data-export](https://github.com/dbmaster/data-export)       |  |
+| [data-export](https://github.com/dbmaster/data-export)       | |
 | [data-search](https://github.com/dbmaster/data-search)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) * [Website](https://www.dbmaster.io/plugins/data-search) |
 | [data-tracker] | |
 | [db-best-practices] (https://github.com/dbmaster/db-best-practices) | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
