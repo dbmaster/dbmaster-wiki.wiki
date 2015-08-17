@@ -9,8 +9,8 @@
 | [data-tracker] | |
 | [db-best-practices] | |
 | [db-landscape] | |
-| [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) |
-| [dbmaster-root] | | 
+| [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) | Maintained in the SUBVERSION. Should be published. Do we need a CI job for dbmaster-api? |
+| [dbmaster-root] | | Maintained in the SUBVERSION. Should be published |
 | [dbmaster-sync] | | Merge into dbmaster-tools |
 | [db-mover] | |
 | [db-query] (https://github.com/dbmaster/db-query) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) |
