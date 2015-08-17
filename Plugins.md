@@ -1,14 +1,14 @@
-| Plugin        | Links | Notes |
-| ------------- |--------|-------|
-| [bulk-export](https://github.com/dbmaster/bulk-export)     | |
-| [contact-links](https://github.com/dbmaster/contact-links) | |
-| [database-sync](https://github.com/dbmaster/database-sync) | |
-| [data-diff](https://github.com/dbmaster/data-diff) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) |
-| [data-export] | |
-| [data-search](https://github.com/dbmaster/data-search) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) |
+| Plugin                                                       | Links | Notes |
+|--------------------------------------------------------------|--------|-------|
+| [bulk-export](https://github.com/dbmaster/bulk-export)       | |
+| [contact-links](https://github.com/dbmaster/contact-links)   | |
+| [database-sync](https://github.com/dbmaster/database-sync)   | |
+| [data-diff](https://github.com/dbmaster/data-diff)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) |
+| [data-export](https://github.com/dbmaster/data-export)       |  |
+| [data-search](https://github.com/dbmaster/data-search)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) * [Website](https://www.dbmaster.io/plugins/data-search) |
 | [data-tracker] | |
 | [db-best-practices] (https://github.com/dbmaster/db-best-practices) | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
-| [db-landscape] | |
+| [db-landscape] (https://github.com/dbmaster/db-landscape) | [Website](https://www.dbmaster.io/plugins/db-landscape) |
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api) | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) | Maintained in the SUBVERSION. Should be published. Do we need a CI job for dbmaster-api? |
 | [dbmaster-root] | | Maintained in the SUBVERSION. Should be published |
 | [dbmaster-sync] | | Merge into dbmaster-tools |
@@ -24,14 +24,14 @@
 | [job-list] | |
 | [ldap-tools] | |
 | [login-audit] | |
-| [model-export] | | Add a button, made embedded |
+| [model-export] | [Website](https://www.dbmaster.io/plugins/model-export) | Add a button, made embedded | 
 | [permission-report](https://github.com/dbmaster/permission-report) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
 | [schema-diff] | |
 | [schema-diff-test] | | Should be merged into schema-diff |
 | [script-runner] | |
 | [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | [table-size] | |
-| [view-tester] | |
+| [view-tester](https://github.com/dbmaster/view-tester) | [Website](https://www.dbmaster.io/plugins/view-tester) |
 | [wmi-query] | |
 | [Application Ownership] | |
 | [Contact Importer] | | Should be merged into inventory-import |
