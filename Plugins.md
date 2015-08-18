@@ -14,7 +14,7 @@
 | + [data-export](https://github.com/dbmaster/data-export)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-export/)| [Website](https://www.dbmaster.io/plugins/data-export) 1.1.0 | 
 | + [data-search](https://github.com/dbmaster/data-search)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) 1.3.0 |
 | x [data-tracker](https://github.com/dbmaster/data-tracker)                     | | | Library without tools
-| t * [db-best-practices] (https://github.com/dbmaster/db-best-practices)          | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |  | Slava: find out why job fails
+| + [db-best-practices] (https://github.com/dbmaster/db-best-practices)          | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |  | 
 | + [db-landscape] (https://github.com/dbmaster/db-landscape)                    | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-landscape/) | [Website](https://www.dbmaster.io/plugins/db-landscape) 0.1.0 |
 | [dbmaster-sync](https://github.com/dbmaster/dbmaster-sync)                   | | | Merge into dbmaster-tools |
 | * [dbmaster-tools](https://github.com/dbmaster/dbmaster-tools)                 |
