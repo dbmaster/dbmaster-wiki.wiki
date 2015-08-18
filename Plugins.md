@@ -7,7 +7,7 @@
 | [data-export](https://github.com/dbmaster/data-export)                       | | [Website](https://www.dbmaster.io/plugins/data-export) 1.1.0 | 
 | [data-search](https://github.com/dbmaster/data-search)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) 1.3.0 |
 | [data-tracker](https://github.com/dbmaster/data-tracker)                     | |
-| [db-best-practices] (https://github.com/dbmaster/db-best-practices)          | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
+| * [db-best-practices] (https://github.com/dbmaster/db-best-practices)          | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |
 | [db-landscape] (https://github.com/dbmaster/db-landscape)                    | | [Website](https://www.dbmaster.io/plugins/db-landscape) 0.1.0 |
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api)                     | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) | | **Maintained in the SUBVERSION**. Should be published. Do we need a CI job for dbmaster-api? |
 | [dbmaster-root](https://github.com/dbmaster/dbmaster-root)                   | | | **Maintained in the SUBVERSION**. Should be published |
@@ -24,17 +24,17 @@
 | [job-history](https://github.com/dbmaster/job-history)                       | [**HOLD CI JOB**] |
 | * [job-list](https://github.com/dbmaster/job-list)                             | | 
 | [ldap-tools](https://github.com/dbmaster/ldap-tools)                         | | | **DEPRECATED**
-| * [login-audit](https://github.com/dbmaster/login-audit)                       | [**HOLD CI JOB**] |
+| [login-audit](https://github.com/dbmaster/login-audit)                       | [**HOLD CI JOB**] |
 | [load-tester](https://github.com/dbmaster/load-tester)                       | | |
 | [model-export](https://github.com/dbmaster/model-export)                     | | [Website](https://www.dbmaster.io/plugins/model-export) 0.0.2 | Add a button, made embedded | 
 | [permission-report](https://github.com/dbmaster/permission-report)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
 | [schema-diff](https://github.com/dbmaster/schema-diff)                       | |
 | [schema-diff-test](https://github.com/dbmaster/schema-diff-test)             | | | Should be merged into schema-diff |
 | [script-runner](https://github.com/dbmaster/script-runner)                   | |
-| [sqlserver-server-info](https://github.com/dbmaster/sqlserver-server-info)   | |
+| * [sqlserver-server-info](https://github.com/dbmaster/sqlserver-server-info)   | |
 | [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info)     | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | [table-size](https://github.com/dbmaster/table-size)                         | [**HOLD CI JOB**] |
 | [view-tester](https://github.com/dbmaster/view-tester)                       | | [Website](https://www.dbmaster.io/plugins/view-tester) 1.1.0 |
-| [wmi-query](https://github.com/dbmaster/wmi-query)                           | | [Website](https://www.dbmaster.io/plugins/wmi-query) 0.3.0 |
+| * [wmi-query](https://github.com/dbmaster/wmi-query)                           | | [Website](https://www.dbmaster.io/plugins/wmi-query) 0.3.0 |
 | [Application Ownership] | |
 | [Contact Importer] | | | Should be merged into inventory-import |
