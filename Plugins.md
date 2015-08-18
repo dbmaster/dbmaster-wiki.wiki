@@ -1,6 +1,11 @@
+### Plugin legend
+
+*  + - tests on 10 and 11 versions exist in CI job
+*  x - plugin does not need tests / CI job
+
 | Plugin                                                                       | CI Job           | Website        | Notes |
 |------------------------------------------------------------------------------|------------------|----------------|-------|
-| [bulk-export](https://github.com/dbmaster/bulk-export)                       | |
+| x [bulk-export](https://github.com/dbmaster/bulk-export)                       | |
 | + [contact-links](https://github.com/dbmaster/contact-links)                   | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~contact-links/) | [Website](https://www.dbmaster.io/plugins/contact-links) 1.2.0 |
 | [database-sync](https://github.com/dbmaster/database-sync)                   | |
 | [data-diff](https://github.com/dbmaster/data-diff)                           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) | [Website](https://www.dbmaster.io/plugins/data-diff) 1.2.0 |
