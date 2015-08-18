@@ -21,10 +21,10 @@
 | [inventory-applications](https://github.com/dbmaster/inventory-applications) | |
 | [inventory-databases](https://github.com/dbmaster/inventory-databases)       | |
 | [inventory-import](https://github.com/dbmaster/inventory-import)             | |
-| [job-history](https://github.com/dbmaster/job-history)                       | [NO CI JOB] |
-| * [job-list](https://github.com/dbmaster/job-list)                             | |
-| [ldap-tools](https://github.com/dbmaster/ldap-tools)                         | | | **DEPRICATED**
-| [login-audit](https://github.com/dbmaster/login-audit)                       | |
+| [job-history](https://github.com/dbmaster/job-history)                       | [**NO CI JOB**] |
+| * [job-list](https://github.com/dbmaster/job-list)                             | | 
+| [ldap-tools](https://github.com/dbmaster/ldap-tools)                         | | | **DEPRECATED**
+| * [login-audit](https://github.com/dbmaster/login-audit)                       | [**NO CI JOB**] |
 | [load-tester](https://github.com/dbmaster/load-tester)                       | | |
 | [model-export](https://github.com/dbmaster/model-export)                     | | [Website](https://www.dbmaster.io/plugins/model-export) 0.0.2 | Add a button, made embedded | 
 | [permission-report](https://github.com/dbmaster/permission-report)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
