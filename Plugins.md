@@ -12,7 +12,7 @@
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api)                     | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) | | **Maintained in the SUBVERSION**. Should be published. Do we need a CI job for dbmaster-api? |
 | [dbmaster-root](https://github.com/dbmaster/dbmaster-root)                   | | | **Maintained in the SUBVERSION**. Should be published |
 | [dbmaster-sync](https://github.com/dbmaster/dbmaster-sync)                   | | | Merge into dbmaster-tools |
-| [dbmaster-tools](https://github.com/dbmaster/dbmaster-tools)                 |
+| * [dbmaster-tools](https://github.com/dbmaster/dbmaster-tools)                 |
 | [db-mover](https://github.com/dbmaster/db-mover)                             | |
 | [db-query](https://github.com/dbmaster/db-query)                             | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
 | [db-script-user](https://github.com/dbmaster/db-script-user)                 | |
