@@ -14,12 +14,12 @@
 | + [data-export](https://github.com/dbmaster/data-export)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-export/)| [Website](https://www.dbmaster.io/plugins/data-export) 1.1.0 | 
 | + [data-search](https://github.com/dbmaster/data-search)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) 1.3.0 |
 | x [data-tracker](https://github.com/dbmaster/data-tracker)                     | | | Library without tools
-| * [db-best-practices] (https://github.com/dbmaster/db-best-practices)          | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |  | Slava: find out why job fails
+| t * [db-best-practices] (https://github.com/dbmaster/db-best-practices)          | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |  | Slava: find out why job fails
 | + [db-landscape] (https://github.com/dbmaster/db-landscape)                    | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-landscape/) | [Website](https://www.dbmaster.io/plugins/db-landscape) 0.1.0 |
 | [dbmaster-api](https://github.com/dbmaster/dbmaster-api)                     | [CI job](http://ci.branegy.com/view/Plugins/job/plugins-dbmaster-api) | | **Maintained in the SUBVERSION**. Should be published. Do we need a CI job for dbmaster-api? |
 | [dbmaster-root](https://github.com/dbmaster/dbmaster-root)                   | | | **Maintained in the SUBVERSION**. Should be published |
 | [dbmaster-sync](https://github.com/dbmaster/dbmaster-sync)                   | | | Merge into dbmaster-tools |
-| t * [dbmaster-tools](https://github.com/dbmaster/dbmaster-tools)                 |
+| * [dbmaster-tools](https://github.com/dbmaster/dbmaster-tools)                 |
 | [db-mover](https://github.com/dbmaster/db-mover)                             | |
 | [db-query](https://github.com/dbmaster/db-query)                             | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
 | [db-script-user](https://github.com/dbmaster/db-script-user)                 | |
