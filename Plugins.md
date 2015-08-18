@@ -7,7 +7,7 @@
 |------------------------------------------------------------------------------|------------------|----------------|-------|
 | x [bulk-export](https://github.com/dbmaster/bulk-export)                       | |
 | + [contact-links](https://github.com/dbmaster/contact-links)                   | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~contact-links/) | [Website](https://www.dbmaster.io/plugins/contact-links) 1.2.0 |
-| [database-sync](https://github.com/dbmaster/database-sync)                   | |
+| [database-sync](https://github.com/dbmaster/database-sync)                   | | | Slava: Need smtp parameters and two sample emails
 | [data-diff](https://github.com/dbmaster/data-diff)                           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-diff/) | [Website](https://www.dbmaster.io/plugins/data-diff) 1.2.0 |
 | + [data-export](https://github.com/dbmaster/data-export)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-export/)| [Website](https://www.dbmaster.io/plugins/data-export) 1.1.0 | 
 | + [data-search](https://github.com/dbmaster/data-search)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~data-search/) | [Website](https://www.dbmaster.io/plugins/data-search) 1.3.0 |
