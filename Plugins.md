@@ -16,7 +16,7 @@
 | x [data-tracker](https://github.com/dbmaster/data-tracker)                     | | | Library without tools
 | + [**db-best-practices**] (https://github.com/dbmaster/db-best-practices)          | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-best-practices/) |  | 
 | + [db-landscape] (https://github.com/dbmaster/db-landscape)                    | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-landscape/) | [Website](https://www.dbmaster.io/plugins/db-landscape) 0.1.0 |
-| [dbmaster-sync](https://github.com/dbmaster/dbmaster-sync)                   | | | Merge into dbmaster-tools |
+| + [dbmaster-sync](https://github.com/dbmaster/dbmaster-sync)                   | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~dbmaster-sync/) | | Merge into dbmaster-tools |
 | * [dbmaster-tools](https://github.com/dbmaster/dbmaster-tools)                 |
 | [db-mover](https://github.com/dbmaster/db-mover)                             | |
 | [db-query](https://github.com/dbmaster/db-query)                             | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
