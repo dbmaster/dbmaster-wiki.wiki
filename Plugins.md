@@ -35,7 +35,7 @@
 | [permission-report](https://github.com/dbmaster/permission-report)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
 | [schema-diff](https://github.com/dbmaster/schema-diff)                       | |
 | [schema-diff-test](https://github.com/dbmaster/schema-diff-test)             | | | Should be merged into schema-diff |
-| [script-runner](https://github.com/dbmaster/script-runner)                   | |
+| + [script-runner](https://github.com/dbmaster/script-runner)                   | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~script-runner/) |
 | + [sqlserver-server-info](https://github.com/dbmaster/sqlserver-server-info)   | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-server-info/) |
 | * [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info)     | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) |
 | x [table-size](https://github.com/dbmaster/table-size)                         | [**HOLD CI JOB**] |
