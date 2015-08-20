@@ -33,7 +33,7 @@
 | [load-tester](https://github.com/dbmaster/load-tester)                       | | |
 | [model-export](https://github.com/dbmaster/model-export)                     | | [Website](https://www.dbmaster.io/plugins/model-export) 0.0.2 | Add a button, made embedded | 
 | [permission-report](https://github.com/dbmaster/permission-report)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
-| + [schema-diff](https://github.com/dbmaster/schema-diff)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~schema-diff/) | | Fix sort order of tests
+| + [schema-diff](https://github.com/dbmaster/schema-diff)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~schema-diff/) | |
 | + [script-runner](https://github.com/dbmaster/script-runner)                   | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~script-runner/) |
 | + [sqlserver-server-info](https://github.com/dbmaster/sqlserver-server-info)   | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-server-info/) |
 | * [sqlserver-space-info](https://github.com/dbmaster/sqlserver-space-info)     | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) | | TODO: Create windows environment for testing
