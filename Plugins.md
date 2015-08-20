@@ -21,7 +21,7 @@
 | [db-mover](https://github.com/dbmaster/db-mover)                             | |
 | + [db-query](https://github.com/dbmaster/db-query)                             | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
 | + [db-script-user](https://github.com/dbmaster/db-script-user)                 | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-script-user/) |
-| * [detached-file-search](https://github.com/dbmaster/detached-file-search)     | |
+| * [detached-file-search](https://github.com/dbmaster/detached-file-search)     | | | TODO: Create windows environment for testing
 | [dictionary-import](https://github.com/dbmaster/dictionary-import)           | | | TODO: Test export / import |
 | [inventory-applications](https://github.com/dbmaster/inventory-applications) | |
 | [inventory-databases](https://github.com/dbmaster/inventory-databases)       | |
