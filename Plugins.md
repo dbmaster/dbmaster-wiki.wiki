@@ -30,7 +30,7 @@
 | * [job-list](https://github.com/dbmaster/job-list)                             | | 
 | x [ldap-tools](https://github.com/dbmaster/ldap-tools)                         | | | **DEPRECATED**
 | x [login-audit](https://github.com/dbmaster/login-audit)                       | [**HOLD CI JOB**] |
-| [load-tester](https://github.com/dbmaster/load-tester)                       | | |
+| x [load-tester](https://github.com/dbmaster/load-tester)                       | | | TODO: Fix it
 | [model-export](https://github.com/dbmaster/model-export)                     | | [Website](https://www.dbmaster.io/plugins/model-export) 0.0.2 | Add a button, made embedded | 
 | + [permission-report](https://github.com/dbmaster/permission-report)           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~permission-report/) |
 | + [schema-diff](https://github.com/dbmaster/schema-diff)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~schema-diff/) | |
