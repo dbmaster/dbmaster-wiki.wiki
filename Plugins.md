@@ -23,8 +23,8 @@
 | + [db-script-user](https://github.com/dbmaster/db-script-user)                 | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-script-user/) |
 | * [detached-file-search](https://github.com/dbmaster/detached-file-search)     | | | TODO: Create windows environment for testing
 | [dictionary-import](https://github.com/dbmaster/dictionary-import)           | | | TODO: Test export / import |
-| [inventory-applications](https://github.com/dbmaster/inventory-applications) | |
-| [inventory-databases](https://github.com/dbmaster/inventory-databases)       | |
+| + [inventory-applications](https://github.com/dbmaster/inventory-applications) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~inventory-applications/)|
+| + [inventory-databases](https://github.com/dbmaster/inventory-databases)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~inventory-databases/)|
 | [inventory-import](https://github.com/dbmaster/inventory-import)             | |
 | x [job-history](https://github.com/dbmaster/job-history)                       | [**HOLD CI JOB**] |
 | * [job-list](https://github.com/dbmaster/job-list)                             | | 
