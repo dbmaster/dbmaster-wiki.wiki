@@ -26,7 +26,7 @@
 | [dictionary-import](https://github.com/dbmaster/dictionary-import)           | | | TODO: Test export / import |
 | + [inventory-applications](https://github.com/dbmaster/inventory-applications) | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~inventory-applications/)|
 | + [inventory-databases](https://github.com/dbmaster/inventory-databases)       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~inventory-databases/)|
-| [inventory-import](https://github.com/dbmaster/inventory-import)             | |
+| + [inventory-import](https://github.com/dbmaster/inventory-import)             | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~inventory-import/)|
 | x [job-history](https://github.com/dbmaster/job-history)                       | [**HOLD CI JOB**] |
 | + [_job-list_](https://github.com/dbmaster/job-list)                           | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~job-list/)| 
 | x [ldap-tools](https://github.com/dbmaster/ldap-tools)                         | | | **DEPRECATED**
