@@ -2,7 +2,6 @@
 
 *  + - tests on 10 and 11 versions exist in CI job
 *  x - plugin does not need tests / CI job
-*  t - there are some tasks for plugin
 *  italic - high priority for the plugin
 
 | Plugin                                                                       | CI Job           | Website        | Notes |
@@ -18,8 +17,8 @@
 | + [db-landscape] (https://github.com/dbmaster/db-landscape)                    | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~db-landscape/) | [Website](https://www.dbmaster.io/plugins/db-landscape) 0.1.0 |
 | + [dbmaster-sync](https://github.com/dbmaster/dbmaster-sync)                   | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~dbmaster-sync/) | | Merge into dbmaster-tools |
 | + [_dbmaster-tools_](https://github.com/dbmaster/dbmaster-tools)               | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~dbmaster-tools/)
-| [dbmaster-test-runner](https://github.com/dbmaster/dbmaster-test-runner)       | | | Run single script test inside DbMaster
-| [db-mover](https://github.com/dbmaster/db-mover)                             | |
+| [dbmaster-test-runner](https://github.com/dbmaster/dbmaster-test-runner)       | | Need fixes | Run single script test inside DbMaster
+| + [db-mover](https://github.com/dbmaster/db-mover)                             | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-mover/) |
 | + [db-query](https://github.com/dbmaster/db-query)                             | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-query/) | [Website](https://www.dbmaster.io/plugins/db-query) 1.4.0 |
 | + [db-script-user](https://github.com/dbmaster/db-script-user)                 | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~db-script-user/) |
 | x [_detached-file-search_](https://github.com/dbmaster/detached-file-search)     | | | TODO: Create windows environment for testing
