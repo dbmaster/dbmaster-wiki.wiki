@@ -36,7 +36,7 @@
 | + [schema-diff](https://github.com/dbmaster/schema-diff)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~schema-diff/) | |
 | + [script-runner](https://github.com/dbmaster/script-runner)                   | [CI Job] (http://ci.branegy.com/view/Plugins/job/plugins~script-runner/) |
 | + [sqlserver-server-info](https://github.com/dbmaster/sqlserver-server-info)   | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-server-info/) |
-| x [_sqlserver-space-info_](https://github.com/dbmaster/sqlserver-space-info)     | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) | | TODO: Create windows environment for testing
+| + [_sqlserver-space-info_](https://github.com/dbmaster/sqlserver-space-info)     | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~sqlserver-space-info/) | |
 | x [table-size](https://github.com/dbmaster/table-size)                         | [**HOLD CI JOB**] |
 | + [view-tester](https://github.com/dbmaster/view-tester)                       | [CI Job](http://ci.branegy.com/view/Plugins/job/plugins~view-tester/)| [Website](https://www.dbmaster.io/plugins/view-tester) 1.1.0 |
 | x [_wmi-query_](https://github.com/dbmaster/wmi-query)                           | | [Website](https://www.dbmaster.io/plugins/wmi-query) 0.3.0 | TODO: Create windows environment for testing
